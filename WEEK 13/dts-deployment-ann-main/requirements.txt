@@ -1,6 +1,5 @@
-
 flask
-tensorflow==2.15.1
+tensorflow==2.16.1
 gunicorn
 pillow
 numpy==1.26.4

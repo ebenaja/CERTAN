@@ -7,7 +7,7 @@ import os
 
 app = Flask(__name__)
 app.config['UPLOAD_FOLDER'] = './static/uploads/'
-model = load_model('model.h5')
+model = load_model('model_final.keras', compile=False)
 
 class_dict = {0: 'Cat (Kucing)', 1: 'Dog (Anjing)'}
 
